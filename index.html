@@ -1724,7 +1724,27 @@
   }
 }
 
-</style>
+
+    .studio-video-panel{
+      width:100%;
+      max-width:1100px;
+      margin:0 auto;
+      overflow:hidden;
+      border-radius:22px;
+      border:1px solid rgba(255,255,255,.10);
+      background:#050505;
+      box-shadow:var(--shadow);
+    }
+    .studio-feature-video{
+      display:block;
+      width:100%;
+      height:auto;
+      aspect-ratio:16/9;
+      object-fit:contain;
+      background:#050505;
+    }
+
+  </style>
 </head>
 <body>
   <div class="shell">
@@ -1887,46 +1907,16 @@
         <div class="container">
           <div class="section-head">
             <div>
-              <h2>Visuels Studio Images</h2>
+              <h2>Studio Boyington</h2>
             </div>
           </div>
 
-          <div class="gallery-grid">
-            <article class="gallery-card">
-              <video class="gallery-video" autoplay muted loop playsinline preload="metadata" aria-label="Gold Audio Signal animé" poster="dj-world-matrix.jpg">
-                <source src="boyington-live-audio-signal2.mp4" type="video/mp4" />
-              </video>
-              <div class="body">
-                <strong>GOLD AUDIO SIGNAL</strong>
-              </div>
-            </article>
-
-            <article class="gallery-card">
-              <img src="logo_remix_boyington.png" alt="Logo Boyington Remix" class="logo-contain" />
-              <div class="body">
-                <strong>BOYINGTON REMIX</strong>
-              </div>
-            </article>
-
-            <article class="gallery-card">
-              <img src="logo_radio_boyington.png" alt="Logo Boyington Radio" class="logo-contain" />
-              <div class="body">
-                <strong>BOYINGTON RADIO</strong>
-              </div>
-            </article>
-
-            <article class="gallery-card">
-              <video class="gallery-video" autoplay muted loop playsinline preload="metadata" aria-label="Red Audio Signal animé">
-                <source src="boyington-live-audio-signal.mp4" type="video/mp4" />
-              </video>
-              <div class="body">
-                <strong>RED AUDIO SIGNAL</strong>
-              </div>
-            </article>
-          </div>
-
-          <div class="pager" aria-hidden="true">
-            <span></span><span></span><span></span><span></span>
+          <div class="studio-video-panel">
+            <video class="studio-feature-video" autoplay muted loop playsinline controls preload="metadata"
+              aria-label="Animation du studio Boyington Web Radio">
+              <source src="boyington-radio-on-air.mp4" type="video/mp4" />
+              Ton navigateur ne prend pas en charge la lecture vidéo.
+            </video>
           </div>
         </div>
       </section>
