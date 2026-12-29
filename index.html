@@ -4,6 +4,20 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content="Boyington Web Radio — site officiel premium noir, argent et rouge avec player SoundCloud, visuels du dépôt GitHub et réseaux officiels." />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="BOYINGTON WEB RADIO" />
+  <meta property="og:title" content="BOYINGTON WEB RADIO | Écoute 24h/24, 7j/7" />
+  <meta property="og:description" content="La radio du son, du mix et de l’énergie. Écoute Boyington Web Radio 24h/24, 7j/7." />
+  <meta property="og:url" content="https://boyingtonremix.github.io/Web-Radio-BOYINGTON-REMIX-24-24/" />
+  <meta property="og:image" content="https://boyingtonremix.github.io/Web-Radio-BOYINGTON-REMIX-24-24/boyington-web-radio-partage.jpg" />
+  <meta property="og:image:secure_url" content="https://boyingtonremix.github.io/Web-Radio-BOYINGTON-REMIX-24-24/boyington-web-radio-partage.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="BOYINGTON WEB RADIO | Écoute 24h/24, 7j/7" />
+  <meta name="twitter:description" content="La radio du son, du mix et de l’énergie. Écoute Boyington Web Radio 24h/24, 7j/7." />
+  <meta name="twitter:image" content="https://boyingtonremix.github.io/Web-Radio-BOYINGTON-REMIX-24-24/boyington-web-radio-partage.jpg" />
   <meta name="theme-color" content="#050505" />
   <title>BOYINGTON WEB RADIO — Site Officiel</title>
   <style>
@@ -1835,6 +1849,7 @@
                 <div class="hero-actions">
                   <a class="btn btn-primary" href="#player">▶ ÉCOUTER LA RADIO</a>
                   <a class="btn btn-secondary" href="#visuels">VOIR LES VISUELS</a>
+                  <button class="btn btn-secondary" id="share-radio" type="button">↗ PARTAGER LA WEB RADIO</button>
                 </div>
               </div>
             </div>
@@ -2777,6 +2792,29 @@
         }, 120);
       }, { passive: true });
     })();
-</script>
+
+    (function(){
+      const shareButton = document.getElementById('share-radio');
+      if (!shareButton) return;
+      const shareData = {
+        title: 'BOYINGTON WEB RADIO',
+        text: 'La radio du son, du mix et de l’énergie. Écoute 24h/24, 7j/7.',
+        url: 'https://boyingtonremix.github.io/Web-Radio-BOYINGTON-REMIX-24-24/'
+      };
+      shareButton.addEventListener('click', async function(){
+        if (navigator.share) {
+          try { await navigator.share(shareData); } catch (error) { if (error && error.name === 'AbortError') return; }
+          return;
+        }
+        try {
+          await navigator.clipboard.writeText(shareData.url);
+          shareButton.textContent = 'LIEN COPIÉ';
+          setTimeout(() => { shareButton.textContent = '↗ PARTAGER LA WEB RADIO'; }, 2200);
+        } catch (error) {
+          window.prompt('Copie le lien de la Web Radio :', shareData.url);
+        }
+      });
+    })();
+  </script>
 </body>
 </html>
