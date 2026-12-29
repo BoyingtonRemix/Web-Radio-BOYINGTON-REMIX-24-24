@@ -1727,13 +1727,14 @@
 
     .studio-video-panel{
       width:100%;
-      max-width:1100px;
-      margin:0 auto;
+      margin:0;
       overflow:hidden;
       border-radius:22px;
+      padding:14px;
       border:1px solid rgba(255,255,255,.10);
-      background:#050505;
+      background:linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.02));
       box-shadow:var(--shadow);
+      box-sizing:border-box;
     }
     .studio-feature-video{
       display:block;
@@ -1741,7 +1742,8 @@
       height:auto;
       aspect-ratio:7/3;
       object-fit:cover;
-      background:#050505;
+      border-radius:22px;
+      background:#000;
     }
 
   </style>
