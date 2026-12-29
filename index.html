@@ -445,11 +445,12 @@
 
     .hero-clock-card{
       border-radius:24px;
-      border:1px solid rgba(255,255,255,.10);
-      /* Fond opaque : aucun élément situé derrière ne transparaît. */
-      background:
-        radial-gradient(circle at 50% 28%, rgba(255,46,63,.13), transparent 30%),
-        #101010;
+      border:1px solid rgba(255,255,255,.14);
+      /* Carte horloge entièrement opaque */
+      background-color:#080808 !important;
+      background-image:none !important;
+      opacity:1 !important;
+      isolation:isolate;
       min-height:182px;
       display:flex;
       flex-direction:column;
@@ -458,20 +459,14 @@
       padding:18px;
       text-align:center;
       gap:10px;
-      box-shadow:
-        inset 0 0 0 1px rgba(255,255,255,.02),
-        0 0 20px rgba(255,46,63,.08);
+      box-shadow:inset 0 0 0 1px rgba(255,255,255,.025), 0 18px 45px rgba(0,0,0,.55);
       position:relative;
       overflow:hidden;
-      animation:clockGlow 3.2s ease-in-out infinite;
+      animation:none !important;
     }
     .hero-clock-card::before{
-      content:"";
-      position:absolute;
-      inset:-20%;
-      background:radial-gradient(circle at 50% 50%, rgba(255,46,63,.15), transparent 46%);
-      pointer-events:none;
-      animation:clockPulse 2.8s ease-in-out infinite;
+      content:none !important;
+      display:none !important;
     }
     .clock-head{
       width:100%;
