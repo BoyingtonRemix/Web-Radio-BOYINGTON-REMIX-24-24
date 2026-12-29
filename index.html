@@ -515,10 +515,10 @@
     .clock-time{
       position:relative;
       z-index:1;
-      font-size:clamp(2rem, 4vw, 3.15rem);
-      line-height:1;
+      font-size:clamp(2.7rem, 5.5vw, 4.2rem);
+      line-height:1.08;
       font-weight:900;
-      letter-spacing:.10em;
+      letter-spacing:.08em;
       color:#fff;
       text-shadow:
         0 0 10px rgba(255,46,63,.72),
@@ -531,8 +531,9 @@
       color:var(--muted);
       text-transform:uppercase;
       letter-spacing:.12em;
-      font-size:.78rem;
-      font-weight:700;
+      font-size:clamp(1rem, 2vw, 1.2rem);
+      font-weight:800;
+      margin-top:8px;
     }
     .clock-sub{
       position:relative;
@@ -1756,6 +1757,31 @@
       background:#000;
     }
 
+  
+    /* Correction forte : panneau de l'horloge et carte sans transparence */
+    aside.panel.hero-side {
+      background: #080808 !important;
+      background-image: none !important;
+      opacity: 1 !important;
+      backdrop-filter: none !important;
+      -webkit-backdrop-filter: none !important;
+    }
+    aside.panel.hero-side > .hero-clock-card {
+      background: #050505 !important;
+      background-color: #050505 !important;
+      background-image: none !important;
+      opacity: 1 !important;
+      backdrop-filter: none !important;
+      -webkit-backdrop-filter: none !important;
+      box-shadow: none !important;
+    }
+    aside.panel.hero-side > .hero-clock-card::before,
+    aside.panel.hero-side > .hero-clock-card::after {
+      content: none !important;
+      display: none !important;
+      background: none !important;
+    }
+
   </style>
 </head>
 <body>
@@ -1869,7 +1895,6 @@
 
               <div class="clock-time" id="heroRadioClock">--:--:--</div>
               <div class="clock-date" id="heroRadioDate">-- --- ----</div>
-              <div class="clock-sub">heure FR temps réel</div>
             </div>
           </aside>
         </div>
