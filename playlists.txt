@@ -139,17 +139,6 @@ TITLE=Playlist 22 Remix Funky Disco
 URL=https://soundcloud.com/boyingtonremix/playlist-22-remix-funky-disco
 [/PLAYLIST]
 
-[PLAYLIST]
-TITLE=Dans mon coeur Gitan By Boyington Remix
-URL=https://soundcloud.com/boyingtonremix/dans-mon-coeur-gitan
-[/PLAYLIST]
-
-
-[PLAYLIST]
-TITLE=Mostacho (Original Mix) by Boyington Remix (Remastered)
-URL=https://soundcloud.com/boyingtonremix/mostacho-original-mix
-[/PLAYLIST]
-
 
 
 
