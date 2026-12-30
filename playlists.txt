@@ -45,7 +45,7 @@ URL=https://soundcloud.com/boyingtonremix/playlist-9-remix-dance-disco
 [/PLAYLIST]
 
 [PLAYLIST]
-TITLE=Playslit 10 Jackers Revenge
+TITLE=Playlist 10 Jackers Revenge
 URL=https://soundcloud.com/boyingtonremix/playslit-10-jackers-revenge
 [/PLAYLIST]
 
