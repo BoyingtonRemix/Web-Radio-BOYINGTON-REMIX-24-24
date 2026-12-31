@@ -144,6 +144,12 @@ TITLE=Playlist 23 EDM 2026
 URL=https://soundcloud.com/boyingtonremix/playlist-23-edm-2026
 [/PLAYLIST]
 
+[PLAYLIST]
+TITLE=Playlist 24 CLUB PARTY 2026
+URL=https://soundcloud.com/boyingtonremix/playlist-24-club-party-2026
+[/PLAYLIST]
+
+
 
 
 
