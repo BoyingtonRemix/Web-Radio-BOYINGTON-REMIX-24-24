@@ -139,6 +139,11 @@ TITLE=Playlist 22 Remix Funky Disco
 URL=https://soundcloud.com/boyingtonremix/playlist-22-remix-funky-disco
 [/PLAYLIST]
 
+[PLAYLIST]
+TITLE=Playlist 23 EDM 2026
+URL=https://soundcloud.com/boyingtonremix/playlist-23-edm-2026
+[/PLAYLIST]
+
 
 
 
